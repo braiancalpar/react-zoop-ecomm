@@ -31,7 +31,7 @@ const ProductCardWithFavorites: React.FC<ProductCardWithFavoritesProps> = memo(
 		product,
 		showAddToCart = false,
 	}) => {
-		console.log('chamou função de product card with favorites');
+		// console.log('chamou função de product card with favorites');
 		// Convert product to the format expected by ProductCard
 		const productForCart = {
 			id: Number(product.id),
