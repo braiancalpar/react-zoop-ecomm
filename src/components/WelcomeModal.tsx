@@ -8,7 +8,7 @@ interface WelcomeModalProps {
 }
 
 const WelcomeModal: React.FC<WelcomeModalProps> = memo(({ open, onClose }) => {
-	console.log('Chamou a função de welcome modal');
+	// console.log('Chamou a função de welcome modal');
 	if (!open) return null;
 
 	return (
