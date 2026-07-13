@@ -72,6 +72,7 @@ export function Home() {
 	// Search results
 	const searchResults = searchTerm
 		? (() => {
+				console.log("Chamou a função de busca");
 				const lowercaseQuery = searchTerm.toLowerCase();
 				return products.filter(
 					product =>
